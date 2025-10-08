@@ -4,7 +4,21 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest --runInBand --verbose --testTimeout=60000",
+    "test:watch": "jest --watch --runInBand --verbose --testTimeout=60000",
+    "typeorm": "typeorm-ts-node-commonjs"
   },
-  "private": true
+  "private": true,
+  "dependencies": {
+    "@types/node": "^24.7.0",
+    "mysql2": "^3.15.2",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.27"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.4",
+    "typescript": "^5.9.3"
+  }
 }
